@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; }
+.nav-link.active-link { font-weight: bold; border-bottom: 2px solid #ffc107; }
+.gallery-img { transition: transform 0.3s ease, opacity 0.3s ease; cursor: pointer; }
+.gallery-img:hover { transform: scale(1.05); opacity: 0.8; }
